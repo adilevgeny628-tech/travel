@@ -1,0 +1,7 @@
+{
+  "name": "China Travel Casey",
+  "description": "A premium travel platform exploring the breathtaking landscapes and rich culture of China, featuring expert guides and an AI travel assistant for international visitors.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
